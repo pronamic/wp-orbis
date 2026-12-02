@@ -148,7 +148,9 @@ jQuery( document ).ready( function( $ ) {
 
 						request.then( function( data ) {
 							success( { results: data.map( mapProject ) } );
-						}, failure );
+						}, function( jqXHR, textStatus ) {
+							failure( textStatus );
+						} );
 					}, 250 );
 
 					return {
