@@ -76,7 +76,7 @@ class Orbis_Core_Plugin extends Orbis_Plugin {
 		$uri = plugin_dir_url( $this->file );
 
 		// Select2
-		$select2_version = '4.1.0';
+		$select2_version = '4.2.0';
 
 		wp_register_script(
 			'select2',
@@ -157,7 +157,7 @@ class Orbis_Core_Plugin extends Orbis_Plugin {
 			'orbis-autocomplete',
 			$this->plugin_url( 'includes/js/autocomplete.js' ),
 			[ 'jquery', 'jquery-ui-autocomplete', 'select2', 'orbis' ],
-			'1.1.0',
+			'1.1.1',
 			true
 		);
 
