@@ -157,7 +157,7 @@ class Orbis_Core_Plugin extends Orbis_Plugin {
 			'orbis-autocomplete',
 			$this->plugin_url( 'includes/js/autocomplete.js' ),
 			[ 'jquery', 'jquery-ui-autocomplete', 'select2', 'orbis' ],
-			'1.0.6',
+			'1.1.0',
 			true
 		);
 
