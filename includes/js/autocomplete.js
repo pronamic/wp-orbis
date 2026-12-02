@@ -48,36 +48,121 @@ jQuery( document ).ready( function( $ ) {
 		selectOnClose: true
 	} );
 
-	$( '.orbis-project-id-control' ).select2( {
-		minimumInputLength: 2,
-		allowClear: true,
-		ajax: {
-			url: orbis.restUrlProjects,
-			dataType: 'json',
-			data: function( params ) {
-				return {
-					_fields: 'orbis_project_id,select2_text',
-					search: params.term
-				};
-			},
-			processResults: function ( data ) {
-				return {
-					results: data.map( function( item ) {
+	/**
+	 * Projects.
+	 *
+	 * The `data-orbis-complete` attribute indicates whether the `<option>`
+	 * elements contain all open projects:
+	 *
+	 * - `true`: filter the options locally, no REST API requests.
+	 * - `false`: filter the options locally first, search the REST API
+	 *   when there are no local results.
+	 * - absent: search the REST API only (legacy markup).
+	 *
+	 * @link https://github.com/pronamic/orbis.pronamic.nl/issues/155
+	 */
+	var mapProject = function( item ) {
+		return {
+			id: item.orbis_project_id,
+			text: item.select2_text
+		};
+	};
+
+	var projectAjax = {
+		url: orbis.restUrlProjects,
+		dataType: 'json',
+		data: function( params ) {
+			return {
+				_fields: 'orbis_project_id,select2_text',
+				search: params.term || ''
+			};
+		}
+	};
+
+	$( '.orbis-project-id-control' ).each( function() {
+		var $select = $( this );
+
+		var complete = $select.data( 'orbis-complete' );
+
+		var options = {
+			allowClear: true,
+			formatNoMatches: formatNoMatches,
+			formatInputTooShort: formatInputTooShort,
+			formatSelectionTooBig: formatSelectionTooBig,
+			formatLoadMore: formatLoadMore,
+			formatSearching: formatSearching,
+			width: '100%',
+			selectOnClose: true
+		};
+
+		if ( true === complete ) {
+			$select.select2( options );
+
+			return;
+		}
+
+		if ( false !== complete ) {
+			$select.select2( $.extend( options, {
+				minimumInputLength: 2,
+				ajax: $.extend( {}, projectAjax, {
+					delay: 250,
+					processResults: function( data ) {
 						return {
-							id: item.orbis_project_id,
-							text: item.select2_text
+							results: data.map( mapProject )
 						};
-					} )
-				};
-			}
-		},
-		formatNoMatches: formatNoMatches,
-		formatInputTooShort: formatInputTooShort,
-		formatSelectionTooBig: formatSelectionTooBig,
-		formatLoadMore: formatLoadMore,
-		formatSearching: formatSearching,
-		width: '100%',
-		selectOnClose: true
+					}
+				} )
+			} ) );
+
+			return;
+		}
+
+		var preloaded = $select.find( 'option' ).filter( function() {
+			return '' !== this.value;
+		} ).map( function() {
+			return {
+				id: this.value,
+				text: this.text
+			};
+		} ).get();
+
+		$select.select2( $.extend( options, {
+			ajax: $.extend( {}, projectAjax, {
+				transport: function( params, success, failure ) {
+					var term = String( params.data.search ).trim().toLowerCase();
+
+					var results = preloaded.filter( function( item ) {
+						return -1 !== item.text.toLowerCase().indexOf( term );
+					} );
+
+					if ( results.length > 0 || term.length < 2 ) {
+						success( { results: results } );
+
+						return { abort: function() {} };
+					}
+
+					var request = null;
+
+					var timeout = setTimeout( function() {
+						request = $.ajax( params );
+
+						request.then( function( data ) {
+							success( { results: data.map( mapProject ) } );
+						}, failure );
+					}, 250 );
+
+					return {
+						abort: function() {
+							clearTimeout( timeout );
+
+							if ( request ) {
+								request.abort();
+							}
+						}
+					};
+				}
+			} )
+		} ) );
 	} );
 
 	$( '.orbis-id-control' ).not( '.orbis-project-id-control' ).select2( {
