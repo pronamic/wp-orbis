@@ -328,7 +328,7 @@ class Orbis_Plugin {
 				];
 
 				// Email.
-				$email = get_post_meta( $organization->post_id, '_orbis_email', true );
+				$email = get_post_meta( $organization->post_id, '_orbis_contact_email', true );
 
 				$organization->email = empty( $email ) ? null : $email;
 
