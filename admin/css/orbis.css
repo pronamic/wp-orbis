@@ -13,21 +13,6 @@ th.column-orbis_project_id {
 }
 
 /**
- * Orbis company meta box
- */
-#orbis_company_details .form-table .title {
-	margin: 0;
-}
-
-#orbis_company_details ::-webkit-input-placeholder {
-   color: #999;
-}
-
-#orbis_company_details :-moz-placeholder {
-	color: #999;
-}
-
-/**
  * Orbis plugins page
  */
 .orbis-plugins-message {

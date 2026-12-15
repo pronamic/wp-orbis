@@ -18,10 +18,6 @@ jQuery( document ).ready( function( $ ) {
 	var formatSearching = function() { return orbisl10n.searching; };
 
 	var wpAction = function( item ) {
-		if ( item.hasClass( 'orbis_company_id_field' ) || item.hasClass( 'orbis-company-id-control' ) ) {
-			return 'company_id_suggest';
-		}
-
 		if ( item.hasClass( 'orbis-organization-id-control' ) ) {
 			return 'organization_id_suggest';
 		}
