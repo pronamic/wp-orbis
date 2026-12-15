@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-15T11:09:58+00:00\n"
+"POT-Creation-Date: 2026-12-15T11:22:25+00:00\n"
 "Project-Id-Version: Orbis 1.3.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/orbis\n"
 "X-Domain: orbis\n"
@@ -18,7 +18,7 @@ msgstr ""
 #: orbis.php:11
 #: classes/orbis-core-admin.php:123
 #: classes/orbis-core-admin.php:124
-#: classes/orbis-core-admin.php:263
+#: classes/orbis-core-admin.php:250
 msgid "Orbis"
 msgstr ""
 
@@ -84,87 +84,6 @@ msgstr ""
 msgid "Active"
 msgstr ""
 
-#: admin/page-stats.php:11
-msgid "Timesheets"
-msgstr ""
-
-#: admin/page-stats.php:34
-#, php-format
-msgid "%d registrations"
-msgstr ""
-
-#: admin/page-stats.php:37
-#, php-format
-msgid "%d seconds"
-msgstr ""
-
-#: admin/page-stats.php:40
-#, php-format
-msgid "%d minutes"
-msgstr ""
-
-#: admin/page-stats.php:43
-#, php-format
-msgid "%d hours"
-msgstr ""
-
-#: admin/page-stats.php:46
-#, php-format
-msgid "%d days"
-msgstr ""
-
-#: admin/page-stats.php:49
-#, php-format
-msgid "%d weeks"
-msgstr ""
-
-#: admin/page-stats.php:53
-msgid "Tasks"
-msgstr ""
-
-#: admin/page-stats.php:70
-#, php-format
-msgid "%d tasks"
-msgstr ""
-
-#: admin/page-stats.php:74
-msgid "Organizations"
-msgstr ""
-
-#: admin/page-stats.php:84
-#, php-format
-msgid "%s organizations"
-msgstr ""
-
-#: admin/page-stats.php:88
-msgid "Projects"
-msgstr ""
-
-#: admin/page-stats.php:105
-#, php-format
-msgid "%d projects"
-msgstr ""
-
-#: admin/page-stats.php:109
-msgid "Domains"
-msgstr ""
-
-#: admin/page-stats.php:127
-msgid "Number domains"
-msgstr ""
-
-#: admin/page-stats.php:131
-msgid "Subscriptions"
-msgstr ""
-
-#: admin/page-stats.php:161
-msgid "Number subscriptions"
-msgstr ""
-
-#: admin/page-stats.php:164
-msgid "Annual Revenue"
-msgstr ""
-
 #: classes/class-access-controller.php:59
 msgid "You do not have access to this Orbis content."
 msgstr ""
@@ -190,49 +109,41 @@ msgid "Settings"
 msgstr ""
 
 #: classes/orbis-core-admin.php:147
-msgid "Orbis Stats"
-msgstr ""
-
-#: classes/orbis-core-admin.php:148
-msgid "Stats"
-msgstr ""
-
-#: classes/orbis-core-admin.php:156
 msgid "Orbis Plugins"
 msgstr ""
 
-#: classes/orbis-core-admin.php:157
+#: classes/orbis-core-admin.php:148
 msgid "Plugins"
 msgstr ""
 
-#: classes/orbis-core-admin.php:269
-#: classes/orbis-core-admin.php:274
+#: classes/orbis-core-admin.php:256
+#: classes/orbis-core-admin.php:261
 msgid "Orbis User"
 msgstr ""
 
-#: classes/orbis-core-admin.php:279
+#: classes/orbis-core-admin.php:266
 msgid "Show user in Orbis."
 msgstr ""
 
-#: classes/orbis-core-admin.php:286
+#: classes/orbis-core-admin.php:273
 msgid "Email preferences"
 msgstr ""
 
-#: classes/orbis-core-admin.php:292
-#: classes/orbis-core-admin.php:297
+#: classes/orbis-core-admin.php:279
+#: classes/orbis-core-admin.php:284
 msgid "Daily update"
 msgstr ""
 
-#: classes/orbis-core-admin.php:320
-#: classes/orbis-core-admin.php:366
+#: classes/orbis-core-admin.php:307
+#: classes/orbis-core-admin.php:353
 msgid "The plugin could not be found"
 msgstr ""
 
-#: classes/orbis-core-admin.php:348
+#: classes/orbis-core-admin.php:335
 msgid "The plugin was installed and activated successfully"
 msgstr ""
 
-#: classes/orbis-core-admin.php:394
+#: classes/orbis-core-admin.php:381
 msgid "The plugin was activated successfully"
 msgstr ""
 

@@ -144,15 +144,6 @@ class Orbis_Core_Admin {
 
 		add_submenu_page(
 			'orbis', // parent_slug
-			__( 'Orbis Stats', 'orbis' ), // page_title
-			__( 'Stats', 'orbis' ), // menu_title
-			'manage_options', // capability
-			'orbis_stats', // menu_slug
-			$this->page_stats( ... ) // function
-		);
-
-		add_submenu_page(
-			'orbis', // parent_slug
 			__( 'Orbis Plugins', 'orbis' ), // page_title
 			__( 'Plugins', 'orbis' ), // menu_title
 			'manage_options', // capability
@@ -210,10 +201,6 @@ class Orbis_Core_Admin {
 
 	public function page_settings() {
 		$this->plugin->plugin_include( 'admin/page-settings.php' );
-	}
-
-	public function page_stats() {
-		$this->plugin->plugin_include( 'admin/page-stats.php' );
 	}
 
 	public function page_plugins() {

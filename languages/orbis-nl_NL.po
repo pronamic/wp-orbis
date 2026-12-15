@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: Pronamic <info@pronamic.nl>\n"
 "Last-Translator: Remco Tolsma <info@remcotolsma.nl>\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-15T11:10:02+00:00\n"
+"PO-Revision-Date: 2026-12-15T11:22:25+00:00\n"
 "POT-Creation-Date: 2024-02-29T14:22:17+00:00\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Project-Id-Version: Orbis\n"
@@ -18,7 +18,7 @@ msgstr ""
 #: orbis.php:11
 #: classes/orbis-core-admin.php:123
 #: classes/orbis-core-admin.php:124
-#: classes/orbis-core-admin.php:263
+#: classes/orbis-core-admin.php:250
 msgid "Orbis"
 msgstr "Orbis"
 
@@ -84,87 +84,6 @@ msgstr "Activeer"
 msgid "Active"
 msgstr "Actief"
 
-#: admin/page-stats.php:11
-msgid "Timesheets"
-msgstr "Werkregistraties"
-
-#: admin/page-stats.php:34
-#, php-format
-msgid "%d registrations"
-msgstr "%d registraties"
-
-#: admin/page-stats.php:37
-#, php-format
-msgid "%d seconds"
-msgstr "%d seconden"
-
-#: admin/page-stats.php:40
-#, php-format
-msgid "%d minutes"
-msgstr "%d minuten"
-
-#: admin/page-stats.php:43
-#, php-format
-msgid "%d hours"
-msgstr "%d uren"
-
-#: admin/page-stats.php:46
-#, php-format
-msgid "%d days"
-msgstr "%d dagen"
-
-#: admin/page-stats.php:49
-#, php-format
-msgid "%d weeks"
-msgstr "%d weken"
-
-#: admin/page-stats.php:53
-msgid "Tasks"
-msgstr "Taken"
-
-#: admin/page-stats.php:70
-#, php-format
-msgid "%d tasks"
-msgstr "%d taken"
-
-#: admin/page-stats.php:74
-msgid "Organizations"
-msgstr "Organisaties"
-
-#: admin/page-stats.php:84
-#, php-format
-msgid "%s organizations"
-msgstr "%s organisaties"
-
-#: admin/page-stats.php:88
-msgid "Projects"
-msgstr "Projecten"
-
-#: admin/page-stats.php:105
-#, php-format
-msgid "%d projects"
-msgstr "%d projecten"
-
-#: admin/page-stats.php:109
-msgid "Domains"
-msgstr "Domeinen"
-
-#: admin/page-stats.php:127
-msgid "Number domains"
-msgstr "Aantal domeinen"
-
-#: admin/page-stats.php:131
-msgid "Subscriptions"
-msgstr "Abonnementen"
-
-#: admin/page-stats.php:161
-msgid "Number subscriptions"
-msgstr "Aantal abonnementen"
-
-#: admin/page-stats.php:164
-msgid "Annual Revenue"
-msgstr "Jaaromzet"
-
 #: classes/class-access-controller.php:59
 msgid "You do not have access to this Orbis content."
 msgstr "Je hebt geen toegang tot deze Orbis-inhoud."
@@ -190,49 +109,41 @@ msgid "Settings"
 msgstr "Instellingen"
 
 #: classes/orbis-core-admin.php:147
-msgid "Orbis Stats"
-msgstr "Orbis statistieken"
-
-#: classes/orbis-core-admin.php:148
-msgid "Stats"
-msgstr "Statistieken"
-
-#: classes/orbis-core-admin.php:156
 msgid "Orbis Plugins"
 msgstr "Orbis plugins"
 
-#: classes/orbis-core-admin.php:157
+#: classes/orbis-core-admin.php:148
 msgid "Plugins"
 msgstr "Plugins"
 
-#: classes/orbis-core-admin.php:269
-#: classes/orbis-core-admin.php:274
+#: classes/orbis-core-admin.php:256
+#: classes/orbis-core-admin.php:261
 msgid "Orbis User"
 msgstr "Orbis gebruiker"
 
-#: classes/orbis-core-admin.php:279
+#: classes/orbis-core-admin.php:266
 msgid "Show user in Orbis."
 msgstr "Toon gebruiker in Orbis."
 
-#: classes/orbis-core-admin.php:286
+#: classes/orbis-core-admin.php:273
 msgid "Email preferences"
 msgstr ""
 
-#: classes/orbis-core-admin.php:292
-#: classes/orbis-core-admin.php:297
+#: classes/orbis-core-admin.php:279
+#: classes/orbis-core-admin.php:284
 msgid "Daily update"
 msgstr ""
 
-#: classes/orbis-core-admin.php:320
-#: classes/orbis-core-admin.php:366
+#: classes/orbis-core-admin.php:307
+#: classes/orbis-core-admin.php:353
 msgid "The plugin could not be found"
 msgstr "De plugin kon niet worden gevonden"
 
-#: classes/orbis-core-admin.php:348
+#: classes/orbis-core-admin.php:335
 msgid "The plugin was installed and activated successfully"
 msgstr "De plugin is succesvol geïnstalleerd en geactiveerd"
 
-#: classes/orbis-core-admin.php:394
+#: classes/orbis-core-admin.php:381
 msgid "The plugin was activated successfully"
 msgstr "De plugin is succesvol geactiveerd"
 
