@@ -17,7 +17,7 @@ $defaults = [
 
 $sections = [
 	'post'               => __( 'Recent Posts', 'orbis' ),
-	'orbis_company'      => __( 'Recent Companies', 'orbis' ),
+	'orbis_organization' => __( 'Recent Organizations', 'orbis' ),
 	'orbis_person'       => __( 'Recent Persons', 'orbis' ),
 	'orbis_project'      => __( 'Recent Projects', 'orbis' ),
 	'orbis_deal'         => __( 'Recent Deals', 'orbis' ),

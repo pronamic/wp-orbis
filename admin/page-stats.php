@@ -71,24 +71,17 @@
 		</li>
 	</ul>
 
-	<h2><?php _e( 'Companies', 'orbis' ); ?></h2>
+	<h2><?php _e( 'Organizations', 'orbis' ); ?></h2>
 
 	<?php
 
-	$query = '
-		SELECT
-			COUNT(id)
-		FROM
-			orbis_companies ;
-	';
-
-	$number_companies = $wpdb->get_var( $query ); // unprepared SQL
+	$number_organizations = wp_count_posts( 'orbis_organization' )->publish;
 
 	?>
 
 	<ul>
 		<li>
-			<?php printf( __( '%d companies', 'orbis' ), number_format_i18n( $number_companies ) ); ?>
+			<?php printf( __( '%s organizations', 'orbis' ), number_format_i18n( $number_organizations ) ); ?>
 		</li>
 	</ul>
 

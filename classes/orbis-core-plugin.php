@@ -254,16 +254,9 @@ class Orbis_Core_Plugin extends Orbis_Plugin {
 		// Roles post capabilities
 		$roles_post_cap = [
 			'super_administrator' => [
-				'orbis_company' => orbis_post_type_capabilities( true, [] ),
 				'orbis_project' => orbis_post_type_capabilities( true, [] ),
 			],
 			'administrator'       => [
-				'orbis_company' => orbis_post_type_capabilities(
-					true,
-					[
-						'delete_post' => false,
-					]
-				),
 				'orbis_project' => orbis_post_type_capabilities(
 					true,
 					[
@@ -272,12 +265,6 @@ class Orbis_Core_Plugin extends Orbis_Plugin {
 				),
 			],
 			'editor'              => [
-				'orbis_company' => orbis_post_type_capabilities(
-					false,
-					[
-						'read_post' => true,
-					]
-				),
 				'orbis_project' => orbis_post_type_capabilities(
 					false,
 					[
@@ -286,12 +273,6 @@ class Orbis_Core_Plugin extends Orbis_Plugin {
 				),
 			],
 			'employee'            => [
-				'orbis_company' => orbis_post_type_capabilities(
-					false,
-					[
-						'read_post' => true,
-					]
-				),
 				'orbis_project' => orbis_post_type_capabilities(
 					false,
 					[

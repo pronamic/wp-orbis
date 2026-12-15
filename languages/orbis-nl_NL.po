@@ -1,24 +1,24 @@
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl_NL\n"
+"Language-Team: Pronamic <info@pronamic.nl>\n"
+"Last-Translator: Remco Tolsma <info@remcotolsma.nl>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-15T11:10:02+00:00\n"
+"POT-Creation-Date: 2024-02-29T14:22:17+00:00\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Project-Id-Version: Orbis\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/orbis\n"
-"Last-Translator: Remco Tolsma <info@remcotolsma.nl>\n"
-"Language-Team: Pronamic <info@pronamic.nl>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-02-29T14:22:17+00:00\n"
-"PO-Revision-Date: 2026-10-05T14:38:54+00:00\n"
-"Language: nl_NL\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Poedit-SourceCharset: UTF-8\n"
 "X-Generator: Poedit 3.4.2\n"
+"X-Poedit-SourceCharset: UTF-8\n"
 
 #. Plugin Name of the plugin
 #: orbis.php:11
-#: classes/orbis-core-admin.php:127
-#: classes/orbis-core-admin.php:128
-#: classes/orbis-core-admin.php:267
+#: classes/orbis-core-admin.php:123
+#: classes/orbis-core-admin.php:124
+#: classes/orbis-core-admin.php:263
 msgid "Orbis"
 msgstr "Orbis"
 
@@ -41,10 +41,6 @@ msgstr "Pronamic"
 #: orbis.php:18
 msgid "https://www.pronamic.eu/"
 msgstr "https://www.pronamic.nl/"
-
-#: admin/page-contacts-export.php:10
-msgid "Export"
-msgstr "Exporteren"
 
 #: admin/page-dashboard.php:9
 #: templates/emails/update.php:22
@@ -74,17 +70,17 @@ msgid "Details"
 msgstr "Details"
 
 #: admin/page-plugins.php:24
-#: classes/orbis-core-admin.php:100
+#: classes/orbis-core-admin.php:96
 msgid "Install"
 msgstr "Installeer"
 
 #: admin/page-plugins.php:32
-#: classes/orbis-core-admin.php:101
+#: classes/orbis-core-admin.php:97
 msgid "Activate"
 msgstr "Activeer"
 
 #: admin/page-plugins.php:39
-#: classes/orbis-core-admin.php:102
+#: classes/orbis-core-admin.php:98
 msgid "Active"
 msgstr "Actief"
 
@@ -132,40 +128,40 @@ msgid "%d tasks"
 msgstr "%d taken"
 
 #: admin/page-stats.php:74
-msgid "Companies"
-msgstr "Bedrijven"
+msgid "Organizations"
+msgstr "Organisaties"
 
-#: admin/page-stats.php:91
+#: admin/page-stats.php:84
 #, php-format
-msgid "%d companies"
-msgstr "%d bedrijven"
+msgid "%s organizations"
+msgstr "%s organisaties"
 
-#: admin/page-stats.php:95
+#: admin/page-stats.php:88
 msgid "Projects"
 msgstr "Projecten"
 
-#: admin/page-stats.php:112
+#: admin/page-stats.php:105
 #, php-format
 msgid "%d projects"
 msgstr "%d projecten"
 
-#: admin/page-stats.php:116
+#: admin/page-stats.php:109
 msgid "Domains"
 msgstr "Domeinen"
 
-#: admin/page-stats.php:134
+#: admin/page-stats.php:127
 msgid "Number domains"
 msgstr "Aantal domeinen"
 
-#: admin/page-stats.php:138
+#: admin/page-stats.php:131
 msgid "Subscriptions"
 msgstr "Abonnementen"
 
-#: admin/page-stats.php:168
+#: admin/page-stats.php:161
 msgid "Number subscriptions"
 msgstr "Aantal abonnementen"
 
-#: admin/page-stats.php:171
+#: admin/page-stats.php:164
 msgid "Annual Revenue"
 msgstr "Jaaromzet"
 
@@ -177,133 +173,133 @@ msgstr "Je hebt geen toegang tot deze Orbis-inhoud."
 msgid "Orbis forbidden"
 msgstr "Orbis verboden"
 
-#: classes/orbis-core-admin.php:103
+#: classes/orbis-core-admin.php:99
 msgid "An unknown error occurred"
 msgstr "Een onbekende fout is opgetreden"
 
-#: classes/orbis-core-admin.php:104
+#: classes/orbis-core-admin.php:100
 msgid "Could not connect to the server"
 msgstr "Een verbinding met de server kon niet worden gemaakt"
 
-#: classes/orbis-core-admin.php:142
+#: classes/orbis-core-admin.php:138
 msgid "Orbis Settings"
 msgstr "Orbis instellingen"
 
-#: classes/orbis-core-admin.php:143
+#: classes/orbis-core-admin.php:139
 msgid "Settings"
 msgstr "Instellingen"
 
-#: classes/orbis-core-admin.php:151
+#: classes/orbis-core-admin.php:147
 msgid "Orbis Stats"
 msgstr "Orbis statistieken"
 
-#: classes/orbis-core-admin.php:152
+#: classes/orbis-core-admin.php:148
 msgid "Stats"
 msgstr "Statistieken"
 
-#: classes/orbis-core-admin.php:160
+#: classes/orbis-core-admin.php:156
 msgid "Orbis Plugins"
 msgstr "Orbis plugins"
 
-#: classes/orbis-core-admin.php:161
+#: classes/orbis-core-admin.php:157
 msgid "Plugins"
 msgstr "Plugins"
 
-#: classes/orbis-core-admin.php:273
-#: classes/orbis-core-admin.php:278
+#: classes/orbis-core-admin.php:269
+#: classes/orbis-core-admin.php:274
 msgid "Orbis User"
 msgstr "Orbis gebruiker"
 
-#: classes/orbis-core-admin.php:283
+#: classes/orbis-core-admin.php:279
 msgid "Show user in Orbis."
 msgstr "Toon gebruiker in Orbis."
 
-#: classes/orbis-core-admin.php:290
+#: classes/orbis-core-admin.php:286
 msgid "Email preferences"
 msgstr ""
 
-#: classes/orbis-core-admin.php:296
-#: classes/orbis-core-admin.php:301
+#: classes/orbis-core-admin.php:292
+#: classes/orbis-core-admin.php:297
 msgid "Daily update"
 msgstr ""
 
-#: classes/orbis-core-admin.php:324
-#: classes/orbis-core-admin.php:370
+#: classes/orbis-core-admin.php:320
+#: classes/orbis-core-admin.php:366
 msgid "The plugin could not be found"
 msgstr "De plugin kon niet worden gevonden"
 
-#: classes/orbis-core-admin.php:352
+#: classes/orbis-core-admin.php:348
 msgid "The plugin was installed and activated successfully"
 msgstr "De plugin is succesvol geïnstalleerd en geactiveerd"
 
-#: classes/orbis-core-admin.php:398
+#: classes/orbis-core-admin.php:394
 msgid "The plugin was activated successfully"
 msgstr "De plugin is succesvol geactiveerd"
 
-#: classes/orbis-core-email.php:26
+#: classes/orbis-core-email.php:27
 msgid "E-mail"
 msgstr "E-mail"
 
-#: classes/orbis-core-email.php:38
+#: classes/orbis-core-email.php:39
 msgid "Frequency"
 msgstr "Frequentie"
 
-#: classes/orbis-core-email.php:50
+#: classes/orbis-core-email.php:51
 msgid "Time"
 msgstr "Tijd"
 
-#: classes/orbis-core-email.php:62
+#: classes/orbis-core-email.php:63
 msgid "Next Schedule"
 msgstr "Volgende planning"
 
-#: classes/orbis-core-email.php:70
+#: classes/orbis-core-email.php:71
 msgid "Subject"
 msgstr "Onderwerp"
 
-#: classes/orbis-core-email.php:81
+#: classes/orbis-core-email.php:82
 msgid "Subject Date Format"
 msgstr "Onderwerp datumnotatie"
 
-#: classes/orbis-core-email.php:92
+#: classes/orbis-core-email.php:93
 msgid "E-mail Manually"
 msgstr "E-mail handmatig"
 
-#: classes/orbis-core-email.php:199
+#: classes/orbis-core-email.php:200
 msgid "Send E-mail"
 msgstr "Verstuur e-mail"
 
-#: classes/orbis-core-email.php:214
+#: classes/orbis-core-email.php:215
 msgid "Not scheduled"
 msgstr "Niet ingepland"
 
-#: classes/orbis-core-email.php:267
+#: classes/orbis-core-email.php:268
 msgid "Orbis Update"
 msgstr "Orbis update"
 
-#: classes/orbis-core-plugin.php:175
+#: classes/orbis-core-plugin.php:166
 msgid "No matches found"
 msgstr "Geen overeenkomsten gevonden"
 
-#: classes/orbis-core-plugin.php:176
+#: classes/orbis-core-plugin.php:167
 #, php-format
 msgid "Please enter %s more characters"
 msgstr "Voer nog %s tekens in."
 
-#: classes/orbis-core-plugin.php:177
+#: classes/orbis-core-plugin.php:168
 #, php-format
 msgid "You can only select %s item"
 msgstr "Je kunt slechts %s item selecteren"
 
-#: classes/orbis-core-plugin.php:178
+#: classes/orbis-core-plugin.php:169
 #, php-format
 msgid "You can only select %s items"
 msgstr "Je kunt slechts %s items selecteren"
 
-#: classes/orbis-core-plugin.php:179
+#: classes/orbis-core-plugin.php:170
 msgid "Loading more results..."
 msgstr "Meer resultaten laden..."
 
-#: classes/orbis-core-plugin.php:180
+#: classes/orbis-core-plugin.php:171
 msgid "Searching..."
 msgstr "Zoeken...."
 
@@ -329,15 +325,15 @@ msgstr "Amerikaanse dollar"
 msgid "Example: %s"
 msgstr "Voorbeeld: %s"
 
-#: classes/orbis-plugin-manager.php:71
+#: classes/orbis-plugin-manager.php:68
 msgid "You don't have the required permissions to install a plugin"
 msgstr "Je hebt niet genoeg rechten om een plugin the installeren"
 
-#: classes/orbis-plugin-manager.php:112
+#: classes/orbis-plugin-manager.php:109
 msgid "Please ensure the file system is writable"
 msgstr "Zorg ervoor dat het bestandsysteem schrijfbaar is"
 
-#: classes/orbis-plugin-manager.php:136
+#: classes/orbis-plugin-manager.php:133
 msgid "You don't have the required permissions to activate a plugin"
 msgstr "Je hebt niet genoeg rechten om een plugin te activeren"
 
@@ -345,13 +341,13 @@ msgstr "Je hebt niet genoeg rechten om een plugin te activeren"
 #: classes/orbis-teams-controller.php:29
 #: classes/orbis-teams-controller.php:62
 #: classes/orbis-teams-controller.php:91
-#: classes/orbis-teams-controller.php:124
+#: classes/orbis-teams-controller.php:122
 msgid "Teams"
 msgstr ""
 
 #: classes/orbis-teams-controller.php:30
 #: classes/orbis-teams-controller.php:94
-#: classes/orbis-teams-controller.php:127
+#: classes/orbis-teams-controller.php:125
 msgid "Team"
 msgstr ""
 
@@ -382,7 +378,7 @@ msgstr ""
 
 #: classes/orbis-teams-controller.php:38
 #: classes/orbis-teams-controller.php:96
-#: classes/orbis-teams-controller.php:129
+#: classes/orbis-teams-controller.php:127
 msgid "No teams found."
 msgstr ""
 
@@ -483,7 +479,7 @@ msgid "Users"
 msgstr ""
 
 #: classes/orbis-teams-controller.php:95
-#: classes/orbis-teams-controller.php:128
+#: classes/orbis-teams-controller.php:126
 msgid "Search teams"
 msgstr ""
 
@@ -507,24 +503,24 @@ msgstr ""
 msgid "Assign user"
 msgstr ""
 
-#: classes/orbis-teams-controller.php:123
-#: classes/orbis-teams-controller.php:133
+#: classes/orbis-teams-controller.php:121
+#: classes/orbis-teams-controller.php:131
 msgid "Content"
 msgstr ""
 
-#: classes/orbis-teams-controller.php:130
+#: classes/orbis-teams-controller.php:128
 msgid "Connect team"
 msgstr ""
 
-#: classes/orbis-teams-controller.php:134
+#: classes/orbis-teams-controller.php:132
 msgid "Search content"
 msgstr ""
 
-#: classes/orbis-teams-controller.php:135
+#: classes/orbis-teams-controller.php:133
 msgid "No content found."
 msgstr ""
 
-#: classes/orbis-teams-controller.php:136
+#: classes/orbis-teams-controller.php:134
 msgid "Connect content"
 msgstr ""
 
@@ -533,8 +529,8 @@ msgid "Recent Posts"
 msgstr "Recente berichten"
 
 #: templates/emails/update.php:20
-msgid "Recent Companies"
-msgstr "Recente bedrijven"
+msgid "Recent Organizations"
+msgstr "Recente organisaties"
 
 #: templates/emails/update.php:21
 msgid "Recent Persons"
