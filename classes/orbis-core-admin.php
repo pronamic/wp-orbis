@@ -117,7 +117,8 @@ class Orbis_Core_Admin {
 		 */
 		global $menu;
 
-		$menu['54.orbis.1'] = [ '', 'read', 'separator-orbis', '', 'wp-menu-separator orbis' ]; // WPCS: override ok.
+		$menu['54.1-orbis'] = [ '', 'read', 'separator-orbis', '', 'wp-menu-separator orbis' ]; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
+		$menu['54.3-orbis'] = [ '', 'read', 'separator-orbis-last', '', 'wp-menu-separator orbis' ]; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 
 		add_menu_page(
 			__( 'Orbis', 'orbis' ), // page_title
@@ -153,35 +154,64 @@ class Orbis_Core_Admin {
 	}
 
 	/**
-	 * Reorder the WC menu items in admin.
+	 * Group the menu items of all Orbis plugins between two separators, in a logical order.
 	 *
-	 * @param mixed $menu_order
-	 * @return array
+	 * Orbis menu items that are not listed here are added to the end of the group.
+	 *
+	 * @param string[] $menu_order Menu slugs in their current order.
+	 * @return string[]
 	 */
 	public function menu_order( $menu_order ) {
-		// Initialize our custom order array
-		$orbis_menu_order = [];
+		$index = array_search( 'separator-orbis', $menu_order, true );
 
-		$orbis_items = [];
-		$other_items = [];
-
-		foreach ( $menu_order as $item ) {
-			if ( str_contains( $item, 'orbis_' ) ) {
-				$orbis_items[] = $item;
-			} else {
-				$other_items[] = $item;
-			}
+		if ( false === $index ) {
+			return $menu_order;
 		}
 
-		$orbis_index = array_search( 'orbis', $other_items, true ) + 1;
+		$orbis_order = [
+			'separator-orbis',
+			'orbis',
 
-		$before = array_slice( $other_items, 0, $orbis_index );
-		$after  = array_slice( $other_items, $orbis_index );
+			// Relations.
+			'edit.php?post_type=orbis_contact',
+			'edit.php?post_type=orbis_organization',
+			'edit.php?post_type=orbis_person',
+			'edit.php?post_type=orbis_contact_group',
+			'edit.php?post_type=orbis_mailing',
 
-		$orbis_menu_order = array_merge( $before, $orbis_items, $after );
+			// Sales.
+			'edit.php?post_type=orbis_deal',
+			'edit.php?post_type=orbis_product',
+			'edit.php?post_type=orbis_subscription',
+			'edit.php?post_type=orbis_credit_case',
 
-		// Return order
-		return $orbis_menu_order;
+			// Work.
+			'edit.php?post_type=orbis_project',
+			'edit.php?post_type=orbis_task',
+			'orbis_timesheets',
+			'edit.php?post_type=orbis_team',
+
+			// Hosting and management.
+			'edit.php?post_type=orbis_domain_name',
+			'edit.php?post_type=orbis_server_host',
+			'edit.php?post_type=orbis_sg_account',
+			'edit.php?post_type=orbis_wp_install',
+			'edit.php?post_type=orbis_monitor',
+			'edit.php?post_type=orbis_keychain',
+		];
+
+		$is_orbis_item = fn( $item ) => in_array( $item, [ 'separator-orbis', 'separator-orbis-last', 'orbis' ], true ) || str_contains( $item, 'orbis_' );
+		$is_other_item = fn( $item ) => ! $is_orbis_item( $item );
+
+		$orbis_items = array_diff( array_filter( $menu_order, $is_orbis_item ), [ 'separator-orbis-last' ] );
+
+		return array_merge(
+			array_filter( array_slice( $menu_order, 0, $index ), $is_other_item ),
+			array_intersect( $orbis_order, $orbis_items ),
+			array_diff( $orbis_items, $orbis_order ),
+			[ 'separator-orbis-last' ],
+			array_filter( array_slice( $menu_order, $index ), $is_other_item )
+		);
 	}
 
 	/**
