@@ -190,6 +190,8 @@ class Orbis_Core_Admin {
 			'edit.php?post_type=orbis_task',
 			'orbis_timesheets',
 			'edit.php?post_type=orbis_team',
+			'edit.php?post_type=orbis_checklist_item',
+			'edit.php?post_type=orbis_email_example',
 
 			// Hosting and management.
 			'edit.php?post_type=orbis_domain_name',
