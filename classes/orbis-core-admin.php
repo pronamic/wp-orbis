@@ -171,6 +171,7 @@ class Orbis_Core_Admin {
 		$orbis_order = [
 			'separator-orbis',
 			'orbis',
+			'orbis-inbox',
 
 			// Relations.
 			'edit.php?post_type=orbis_contact',
@@ -202,7 +203,7 @@ class Orbis_Core_Admin {
 			'edit.php?post_type=orbis_keychain',
 		];
 
-		$is_orbis_item = fn( $item ) => in_array( $item, [ 'separator-orbis', 'separator-orbis-last', 'orbis' ], true ) || str_contains( $item, 'orbis_' );
+		$is_orbis_item = fn( $item ) => in_array( $item, [ 'separator-orbis', 'separator-orbis-last', 'orbis' ], true ) || str_starts_with( $item, 'orbis-' ) || str_contains( $item, 'orbis_' );
 		$is_other_item = fn( $item ) => ! $is_orbis_item( $item );
 
 		$orbis_items = array_diff( array_filter( $menu_order, $is_orbis_item ), [ 'separator-orbis-last' ] );
